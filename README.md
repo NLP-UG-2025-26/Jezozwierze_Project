@@ -1,1 +1,1 @@
-# Jezozwierze_Project
+**Kuchenny Tłumacz** to strona internetowa, która pomaga zrozumieć każdy przepis. Użytkownik wkleja link do wybranego przepisu, a strona odczytuje jego treść i wyświetla najważniejsze informacje: tytuł, czas przygotowania, liczbę porcji, składniki, sposób przygotowania i potencjalne alergeny. Ta strona ułatwia korzystanie nie tylko z polskich przepisów. Upraszcza ona też angielskie przepisy i przelicza miary takie jak cups, tbsp, tsp, oz na mililitry i gramy.

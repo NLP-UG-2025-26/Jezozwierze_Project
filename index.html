@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuchenny Tłumacz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="przepis.html">Przepis</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Kuchenny Tłumacz</h1>
+        <p> Wklej tutaj link do wybranego przepisu, a strona pokaże go w czetelnej formie. Otrzymasz: listę składników, sposób przygotowania, przeliczniki miar i informacje o alergenach.
+        </p>
+    </header>
+
+    <main>
+        <form action="przepis.html" method="get">
+            <label for="link-przepisu">Wklej link do przepisu:</label>
+            <input type="url" id="link-przepisu" name="link" placeholder="https://przykład.com/przepis">
+            <button type="submit">Przetłumacz przepis</button>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <section class="footer-section">
+                <h2>Kontakt</h2>
+                <address>
+                    <a href="mailto:kontakt@przykład.com">kontakt@przykład.com</a>
+                </address>
+            </section>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kuchenny Tłumacz. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
